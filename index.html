@@ -55,6 +55,52 @@
         </footer>
     </div>
 
+    <div class="phone-mockup" id="planImportador">
+        <div class="notch"></div>
+
+        <header class="app-header">
+            <h1>Leiar - Plan Importador</h1>
+            <p>Cotizador de Perfumes</p>
+        </header>
+
+        <main class="app-body">
+            <div class="input-card">
+                <div class="input-group">
+                    <input type="text" id="nombreImportador" placeholder="Nombre (Ej. Club de Nuit)">
+                </div>
+                <div class="row">
+                    <div class="input-group half">
+                        <input type="number" id="precioUsdImportador" placeholder="Precio ($)" step="0.01">
+                    </div>
+                    <div class="input-group half">
+                        <input type="number" id="cantidadImportador" placeholder="Cant." min="1" max="30">
+                    </div>
+                </div>
+
+                <button id="btnCalcularImportador" class="btn btn-primary">Calcular</button>
+
+                <div id="previewResultImportador" class="preview-hidden">
+                    <p>Unitario: <span id="resultadoUnitarioImportador">S/ 0.00</span></p>
+                    <button id="btnAgregarImportador" class="btn btn-success">Agregar a la lista</button>
+                </div>
+            </div>
+
+            <div class="list-header">
+                <h3>Lista de Pedido (<span id="contadorItemsImportador">0</span>/30)</h3>
+            </div>
+
+            <div class="items-container" id="listaPerfumesImportador"></div>
+        </main>
+
+        <footer class="app-footer">
+            <div class="total-row">
+                <span>Total Estimado:</span>
+                <span id="montoTotalImportador">S/ 0.00</span>
+            </div>
+        </footer>
+    </div>
+
     <script src="script.js"></script>
+    <script src="script-importador.js"></script>
 </body>
 </html>

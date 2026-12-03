@@ -10,12 +10,17 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
+    flex-wrap: wrap;
+    gap: 48px;
+    padding: 24px;
 }
 
 /* Diseño del Celular */
 .phone-mockup {
     width: 360px;
+    max-width: 100%;
+    flex-shrink: 0;
     height: 740px;
     background-color: #f4f7f6;
     border-radius: 40px;
@@ -133,7 +138,8 @@ input:focus {
 }
 
 /* Área de Previsualización */
-#previewResult {
+#previewResult,
+#previewResultImportador {
     margin-top: 15px;
     text-align: center;
     font-weight: 600;
@@ -153,7 +159,8 @@ input:focus {
     opacity: 1;
 }
 
-#resultadoUnitario {
+#resultadoUnitario,
+#resultadoUnitarioImportador {
     color: #1e88e5;
     font-size: 18px;
 }
@@ -239,7 +246,8 @@ input:focus {
     color: #333;
 }
 
-#montoTotal {
+#montoTotal,
+#montoTotalImportador {
     color: #37b7c3;
     font-size: 22px;
 }
